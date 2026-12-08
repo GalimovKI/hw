@@ -1,0 +1,92 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: smoke.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 5 max VUs, 45s max duration (incl. graceful stop):
+              * default: 5 looping VUs for 15s (gracefulStop: 30s)
+
+
+running (01.0s), 5/5 VUs, 2711 complete and 0 interrupted iterations
+default   [   7% ] 5 VUs  01.0s/15s
+
+running (02.0s), 5/5 VUs, 6109 complete and 0 interrupted iterations
+default   [  13% ] 5 VUs  02.0s/15s
+
+running (03.0s), 5/5 VUs, 9909 complete and 0 interrupted iterations
+default   [  20% ] 5 VUs  03.0s/15s
+
+running (04.0s), 5/5 VUs, 13335 complete and 0 interrupted iterations
+default   [  27% ] 5 VUs  04.0s/15s
+
+running (05.0s), 5/5 VUs, 16694 complete and 0 interrupted iterations
+default   [  33% ] 5 VUs  05.0s/15s
+
+running (06.0s), 5/5 VUs, 20711 complete and 0 interrupted iterations
+default   [  40% ] 5 VUs  06.0s/15s
+
+running (07.0s), 5/5 VUs, 24162 complete and 0 interrupted iterations
+default   [  47% ] 5 VUs  07.0s/15s
+
+running (08.0s), 5/5 VUs, 26108 complete and 0 interrupted iterations
+default   [  53% ] 5 VUs  08.0s/15s
+
+running (09.0s), 5/5 VUs, 29399 complete and 0 interrupted iterations
+default   [  60% ] 5 VUs  09.0s/15s
+
+running (10.0s), 5/5 VUs, 32936 complete and 0 interrupted iterations
+default   [  67% ] 5 VUs  10.0s/15s
+
+running (11.0s), 5/5 VUs, 35726 complete and 0 interrupted iterations
+default   [  73% ] 5 VUs  11.0s/15s
+
+running (12.0s), 5/5 VUs, 38181 complete and 0 interrupted iterations
+default   [  80% ] 5 VUs  12.0s/15s
+
+running (13.0s), 5/5 VUs, 40747 complete and 0 interrupted iterations
+default   [  87% ] 5 VUs  13.0s/15s
+
+running (14.0s), 5/5 VUs, 44426 complete and 0 interrupted iterations
+default   [  93% ] 5 VUs  14.0s/15s
+
+running (15.0s), 5/5 VUs, 48121 complete and 0 interrupted iterations
+default   [ 100% ] 5 VUs  15.0s/15s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 96266   6417.611827/s
+    checks_succeeded...: 100.00% 96266 out of 96266
+    checks_failed......: 0.00%   0 out of 96266
+
+    ✓ quotes: HTTP 200
+    ✓ quotes: nonempty array
+
+    HTTP
+    http_req_duration..............: avg=1.51ms min=169µs    med=532µs    max=76.73ms p(90)=1.56ms p(95)=2.76ms
+      { expected_response:true }...: avg=1.51ms min=169µs    med=532µs    max=76.73ms p(90)=1.56ms p(95)=2.76ms
+    http_req_failed................: 0.00%  0 out of 48133
+    http_reqs......................: 48133  3208.805913/s
+
+    EXECUTION
+    iteration_duration.............: avg=1.55ms min=192.29µs med=564.62µs max=76.82ms p(90)=1.61ms p(95)=2.81ms
+    iterations.....................: 48133  3208.805913/s
+    vus............................: 5      min=5          max=5
+    vus_max........................: 5      min=5          max=5
+
+    NETWORK
+    data_received..................: 30 MB  2.0 MB/s
+    data_sent......................: 3.9 MB 257 kB/s
+
+
+
+
+running (15.0s), 0/5 VUs, 48133 complete and 0 interrupted iterations
+default ✓ [ 100% ] 5 VUs  15s

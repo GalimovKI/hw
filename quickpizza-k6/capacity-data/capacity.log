@@ -1,0 +1,1151 @@
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: capacity_test.js
+ web dashboard:
+        output: csv (capacity-data/capacity.csv.gz)
+
+     scenarios: (100.00%) 2 scenarios, 360 max VUs, 2m15s max duration (incl. graceful stop):
+              * read: Up to 280.00 iterations/s for 2m10s over 10 stages (maxVUs: 240, exec: read, gracefulStop: 5s)
+              * write: Up to 70.00 iterations/s for 2m10s over 10 stages (maxVUs: 120, exec: write, gracefulStop: 5s)
+
+
+running (0m01.0s), 001/360 VUs, 31 complete and 0 interrupted iterations
+read    [   1% ] 000/240 VUs  0m00.7s/2m10s  040.00 iters/s
+write   [   1% ] 001/120 VUs  0m00.7s/2m10s  10.00 iters/s
+
+running (0m02.0s), 001/360 VUs, 81 complete and 0 interrupted iterations
+read    [   1% ] 000/240 VUs  0m01.7s/2m10s  040.00 iters/s
+write   [   1% ] 001/120 VUs  0m01.7s/2m10s  10.00 iters/s
+
+running (0m03.0s), 000/360 VUs, 132 complete and 0 interrupted iterations
+read    [   2% ] 000/240 VUs  0m02.7s/2m10s  040.00 iters/s
+write   [   2% ] 000/120 VUs  0m02.7s/2m10s  10.00 iters/s
+
+running (0m04.0s), 000/360 VUs, 182 complete and 0 interrupted iterations
+read    [   3% ] 000/240 VUs  0m03.7s/2m10s  040.00 iters/s
+write   [   3% ] 000/120 VUs  0m03.7s/2m10s  10.00 iters/s
+
+running (0m05.0s), 000/360 VUs, 232 complete and 0 interrupted iterations
+read    [   4% ] 000/240 VUs  0m04.7s/2m10s  040.00 iters/s
+write   [   4% ] 000/120 VUs  0m04.7s/2m10s  10.00 iters/s
+
+running (0m06.0s), 001/360 VUs, 281 complete and 0 interrupted iterations
+read    [   4% ] 000/240 VUs  0m05.7s/2m10s  040.00 iters/s
+write   [   4% ] 001/120 VUs  0m05.7s/2m10s  10.00 iters/s
+
+running (0m07.0s), 000/360 VUs, 332 complete and 0 interrupted iterations
+read    [   5% ] 000/240 VUs  0m06.7s/2m10s  040.00 iters/s
+write   [   5% ] 000/120 VUs  0m06.7s/2m10s  10.00 iters/s
+
+running (0m08.0s), 001/360 VUs, 381 complete and 0 interrupted iterations
+read    [   6% ] 000/240 VUs  0m07.7s/2m10s  040.00 iters/s
+write   [   6% ] 001/120 VUs  0m07.7s/2m10s  10.00 iters/s
+
+running (0m09.0s), 000/360 VUs, 432 complete and 0 interrupted iterations
+read    [   7% ] 000/240 VUs  0m08.7s/2m10s  040.00 iters/s
+write   [   7% ] 000/120 VUs  0m08.7s/2m10s  10.00 iters/s
+
+running (0m10.0s), 000/360 VUs, 482 complete and 0 interrupted iterations
+read    [   7% ] 000/240 VUs  0m09.7s/2m10s  040.00 iters/s
+write   [   7% ] 000/120 VUs  0m09.7s/2m10s  10.00 iters/s
+
+running (0m11.0s), 000/360 VUs, 532 complete and 0 interrupted iterations
+read    [   8% ] 000/240 VUs  0m10.7s/2m10s  040.00 iters/s
+write   [   8% ] 000/120 VUs  0m10.7s/2m10s  10.00 iters/s
+
+running (0m12.0s), 001/360 VUs, 581 complete and 0 interrupted iterations
+read    [   9% ] 000/240 VUs  0m11.7s/2m10s  040.00 iters/s
+write   [   9% ] 001/120 VUs  0m11.7s/2m10s  10.00 iters/s
+
+running (0m13.0s), 001/360 VUs, 631 complete and 0 interrupted iterations
+read    [  10% ] 000/240 VUs  0m12.7s/2m10s  040.00 iters/s
+write   [  10% ] 001/120 VUs  0m12.7s/2m10s  10.00 iters/s
+
+running (0m14.0s), 000/360 VUs, 682 complete and 0 interrupted iterations
+read    [  11% ] 000/240 VUs  0m13.7s/2m10s  040.00 iters/s
+write   [  11% ] 000/120 VUs  0m13.7s/2m10s  10.00 iters/s
+
+running (0m15.0s), 001/360 VUs, 731 complete and 0 interrupted iterations
+read    [  11% ] 000/240 VUs  0m14.7s/2m10s  040.00 iters/s
+write   [  11% ] 001/120 VUs  0m14.7s/2m10s  10.00 iters/s
+
+running (0m16.0s), 000/360 VUs, 782 complete and 0 interrupted iterations
+read    [  12% ] 000/240 VUs  0m15.7s/2m10s  040.00 iters/s
+write   [  12% ] 000/120 VUs  0m15.7s/2m10s  10.00 iters/s
+
+running (0m17.0s), 000/360 VUs, 832 complete and 0 interrupted iterations
+read    [  13% ] 000/240 VUs  0m16.7s/2m10s  040.00 iters/s
+write   [  13% ] 000/120 VUs  0m16.7s/2m10s  10.00 iters/s
+
+running (0m18.0s), 004/360 VUs, 878 complete and 0 interrupted iterations
+read    [  14% ] 003/240 VUs  0m17.7s/2m10s  040.00 iters/s
+write   [  14% ] 001/120 VUs  0m17.7s/2m10s  10.00 iters/s
+
+running (0m19.0s), 041/360 VUs, 891 complete and 0 interrupted iterations
+read    [  14% ] 030/240 VUs  0m18.7s/2m10s  040.00 iters/s
+write   [  14% ] 011/120 VUs  0m18.7s/2m10s  10.00 iters/s
+
+running (0m20.0s), 000/360 VUs, 982 complete and 0 interrupted iterations
+read    [  15% ] 000/240 VUs  0m19.7s/2m10s  040.00 iters/s
+write   [  15% ] 000/120 VUs  0m19.7s/2m10s  10.00 iters/s
+
+running (0m21.0s), 001/360 VUs, 1031 complete and 0 interrupted iterations
+read    [  16% ] 000/240 VUs  0m20.7s/2m10s  040.00 iters/s
+write   [  16% ] 001/120 VUs  0m20.7s/2m10s  10.00 iters/s
+
+running (0m22.0s), 001/360 VUs, 1081 complete and 0 interrupted iterations
+read    [  17% ] 000/240 VUs  0m21.7s/2m10s  040.00 iters/s
+write   [  17% ] 001/120 VUs  0m21.7s/2m10s  10.00 iters/s
+
+running (0m23.0s), 000/360 VUs, 1132 complete and 0 interrupted iterations
+read    [  17% ] 000/240 VUs  0m22.7s/2m10s  040.00 iters/s
+write   [  17% ] 000/120 VUs  0m22.7s/2m10s  10.00 iters/s
+
+running (0m24.0s), 001/360 VUs, 1181 complete and 0 interrupted iterations
+read    [  18% ] 000/240 VUs  0m23.7s/2m10s  040.00 iters/s
+write   [  18% ] 001/120 VUs  0m23.7s/2m10s  10.00 iters/s
+
+running (0m25.0s), 000/360 VUs, 1232 complete and 0 interrupted iterations
+read    [  19% ] 000/240 VUs  0m24.7s/2m10s  040.00 iters/s
+write   [  19% ] 000/120 VUs  0m24.7s/2m10s  10.00 iters/s
+
+running (0m26.0s), 001/360 VUs, 1281 complete and 0 interrupted iterations
+read    [  20% ] 000/240 VUs  0m25.7s/2m10s  040.00 iters/s
+write   [  20% ] 001/120 VUs  0m25.7s/2m10s  10.00 iters/s
+
+running (0m27.0s), 002/360 VUs, 1339 complete and 0 interrupted iterations
+read    [  21% ] 001/240 VUs  0m26.7s/2m10s  060.08 iters/s
+write   [  21% ] 001/120 VUs  0m26.7s/2m10s  15.08 iters/s
+
+running (0m28.0s), 002/360 VUs, 1432 complete and 0 interrupted iterations
+read    [  21% ] 000/240 VUs  0m27.7s/2m10s  090.06 iters/s
+write   [  21% ] 002/120 VUs  0m27.7s/2m10s  22.64 iters/s
+
+running (0m29.0s), 002/360 VUs, 1555 complete and 0 interrupted iterations
+read    [  22% ] 001/240 VUs  0m28.7s/2m10s  100.00 iters/s
+write   [  22% ] 001/120 VUs  0m28.7s/2m10s  25.00 iters/s
+
+running (0m30.0s), 003/360 VUs, 1679 complete and 0 interrupted iterations
+read    [  23% ] 001/240 VUs  0m29.7s/2m10s  100.00 iters/s
+write   [  23% ] 002/120 VUs  0m29.7s/2m10s  25.00 iters/s
+
+running (0m31.0s), 033/360 VUs, 1774 complete and 0 interrupted iterations
+read    [  24% ] 026/240 VUs  0m30.7s/2m10s  100.00 iters/s
+write   [  24% ] 007/120 VUs  0m30.7s/2m10s  25.00 iters/s
+
+running (0m32.0s), 142/360 VUs, 1790 complete and 0 interrupted iterations
+read    [  24% ] 110/240 VUs  0m31.7s/2m10s  100.00 iters/s
+write   [  24% ] 032/120 VUs  0m31.7s/2m10s  25.00 iters/s
+
+running (0m33.0s), 198/360 VUs, 1859 complete and 0 interrupted iterations
+read    [  25% ] 152/240 VUs  0m32.7s/2m10s  100.00 iters/s
+write   [  25% ] 046/120 VUs  0m32.7s/2m10s  25.00 iters/s
+
+running (0m34.0s), 200/360 VUs, 1982 complete and 0 interrupted iterations
+read    [  26% ] 159/240 VUs  0m33.7s/2m10s  100.00 iters/s
+write   [  26% ] 041/120 VUs  0m33.7s/2m10s  25.00 iters/s
+
+running (0m35.0s), 101/360 VUs, 2206 complete and 0 interrupted iterations
+read    [  27% ] 039/240 VUs  0m34.7s/2m10s  100.00 iters/s
+write   [  27% ] 062/120 VUs  0m34.7s/2m10s  25.00 iters/s
+time="2026-12-07T17:05:29+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (0m36.0s), 031/360 VUs, 2400 complete and 0 interrupted iterations
+read    [  27% ] 010/240 VUs  0m35.7s/2m10s  100.00 iters/s
+write   [  27% ] 020/120 VUs  0m35.7s/2m10s  25.00 iters/s
+
+running (0m37.0s), 002/360 VUs, 2555 complete and 0 interrupted iterations
+read    [  28% ] 001/240 VUs  0m36.7s/2m10s  100.00 iters/s
+write   [  28% ] 001/120 VUs  0m36.7s/2m10s  25.00 iters/s
+
+running (0m38.0s), 003/360 VUs, 2679 complete and 0 interrupted iterations
+read    [  29% ] 001/240 VUs  0m37.7s/2m10s  100.00 iters/s
+write   [  29% ] 002/120 VUs  0m37.7s/2m10s  25.00 iters/s
+
+running (0m39.0s), 046/360 VUs, 2761 complete and 0 interrupted iterations
+read    [  30% ] 034/240 VUs  0m38.7s/2m10s  100.00 iters/s
+write   [  30% ] 012/120 VUs  0m38.7s/2m10s  25.00 iters/s
+
+running (0m40.0s), 003/360 VUs, 2929 complete and 0 interrupted iterations
+read    [  31% ] 001/240 VUs  0m39.7s/2m10s  100.00 iters/s
+write   [  31% ] 002/120 VUs  0m39.7s/2m10s  25.00 iters/s
+
+running (0m41.0s), 001/360 VUs, 3056 complete and 0 interrupted iterations
+read    [  31% ] 001/240 VUs  0m40.7s/2m10s  100.00 iters/s
+write   [  31% ] 000/120 VUs  0m40.7s/2m10s  25.00 iters/s
+
+running (0m42.0s), 002/360 VUs, 3180 complete and 0 interrupted iterations
+read    [  32% ] 001/240 VUs  0m41.7s/2m10s  100.00 iters/s
+write   [  32% ] 001/120 VUs  0m41.7s/2m10s  25.00 iters/s
+
+running (0m43.0s), 002/360 VUs, 3305 complete and 0 interrupted iterations
+read    [  33% ] 001/240 VUs  0m42.7s/2m10s  100.00 iters/s
+write   [  33% ] 001/120 VUs  0m42.7s/2m10s  25.00 iters/s
+
+running (0m44.0s), 003/360 VUs, 3429 complete and 0 interrupted iterations
+read    [  34% ] 001/240 VUs  0m43.7s/2m10s  100.00 iters/s
+write   [  34% ] 002/120 VUs  0m43.7s/2m10s  25.00 iters/s
+
+running (0m45.0s), 002/360 VUs, 3555 complete and 0 interrupted iterations
+read    [  34% ] 001/240 VUs  0m44.7s/2m10s  100.00 iters/s
+write   [  34% ] 001/120 VUs  0m44.7s/2m10s  25.00 iters/s
+
+running (0m46.0s), 002/360 VUs, 3680 complete and 0 interrupted iterations
+read    [  35% ] 000/240 VUs  0m45.7s/2m10s  100.00 iters/s
+write   [  35% ] 002/120 VUs  0m45.7s/2m10s  25.00 iters/s
+
+running (0m47.0s), 003/360 VUs, 3804 complete and 0 interrupted iterations
+read    [  36% ] 001/240 VUs  0m46.7s/2m10s  100.00 iters/s
+write   [  36% ] 002/120 VUs  0m46.7s/2m10s  25.00 iters/s
+
+running (0m48.0s), 003/360 VUs, 3929 complete and 0 interrupted iterations
+read    [  37% ] 001/240 VUs  0m47.7s/2m10s  100.00 iters/s
+write   [  37% ] 002/120 VUs  0m47.7s/2m10s  25.00 iters/s
+
+running (0m49.0s), 001/360 VUs, 4056 complete and 0 interrupted iterations
+read    [  37% ] 001/240 VUs  0m48.7s/2m10s  100.00 iters/s
+write   [  37% ] 000/120 VUs  0m48.7s/2m10s  25.00 iters/s
+
+running (0m50.0s), 003/360 VUs, 4179 complete and 0 interrupted iterations
+read    [  38% ] 001/240 VUs  0m49.7s/2m10s  100.00 iters/s
+write   [  38% ] 002/120 VUs  0m49.7s/2m10s  25.00 iters/s
+
+running (0m51.0s), 006/360 VUs, 4301 complete and 0 interrupted iterations
+read    [  39% ] 003/240 VUs  0m50.7s/2m10s  100.00 iters/s
+write   [  39% ] 003/120 VUs  0m50.7s/2m10s  25.00 iters/s
+
+running (0m52.0s), 002/360 VUs, 4430 complete and 0 interrupted iterations
+read    [  40% ] 000/240 VUs  0m51.7s/2m10s  100.00 iters/s
+write   [  40% ] 002/120 VUs  0m51.7s/2m10s  25.00 iters/s
+
+running (0m53.0s), 001/360 VUs, 4564 complete and 0 interrupted iterations
+read    [  41% ] 000/240 VUs  0m52.7s/2m10s  119.79 iters/s
+write   [  41% ] 001/120 VUs  0m52.7s/2m10s  30.04 iters/s
+
+running (0m54.0s), 002/360 VUs, 4732 complete and 0 interrupted iterations
+read    [  41% ] 000/240 VUs  0m53.7s/2m10s  149.83 iters/s
+write   [  41% ] 002/120 VUs  0m53.7s/2m10s  37.58 iters/s
+
+running (0m55.0s), 003/360 VUs, 4928 complete and 0 interrupted iterations
+read    [  42% ] 000/240 VUs  0m54.7s/2m10s  160.00 iters/s
+write   [  42% ] 003/120 VUs  0m54.7s/2m10s  40.00 iters/s
+
+running (0m56.0s), 004/360 VUs, 5128 complete and 0 interrupted iterations
+read    [  43% ] 001/240 VUs  0m55.7s/2m10s  160.00 iters/s
+write   [  43% ] 003/120 VUs  0m55.7s/2m10s  40.00 iters/s
+
+running (0m57.0s), 003/360 VUs, 5329 complete and 0 interrupted iterations
+read    [  44% ] 001/240 VUs  0m56.7s/2m10s  160.00 iters/s
+write   [  44% ] 002/120 VUs  0m56.7s/2m10s  40.00 iters/s
+
+running (0m58.0s), 004/360 VUs, 5528 complete and 0 interrupted iterations
+read    [  44% ] 001/240 VUs  0m57.7s/2m10s  160.00 iters/s
+write   [  44% ] 003/120 VUs  0m57.7s/2m10s  40.00 iters/s
+
+running (0m59.0s), 002/360 VUs, 5729 complete and 0 interrupted iterations
+read    [  45% ] 000/240 VUs  0m58.7s/2m10s  160.00 iters/s
+write   [  45% ] 002/120 VUs  0m58.7s/2m10s  40.00 iters/s
+
+running (1m00.0s), 003/360 VUs, 5928 complete and 0 interrupted iterations
+read    [  46% ] 000/240 VUs  0m59.7s/2m10s  160.00 iters/s
+write   [  46% ] 003/120 VUs  0m59.7s/2m10s  40.00 iters/s
+
+running (1m01.0s), 005/360 VUs, 6127 complete and 0 interrupted iterations
+read    [  47% ] 001/240 VUs  1m00.7s/2m10s  160.00 iters/s
+write   [  47% ] 004/120 VUs  1m00.7s/2m10s  40.00 iters/s
+
+running (1m02.0s), 004/360 VUs, 6327 complete and 0 interrupted iterations
+read    [  47% ] 000/240 VUs  1m01.7s/2m10s  160.00 iters/s
+write   [  47% ] 004/120 VUs  1m01.7s/2m10s  40.00 iters/s
+
+running (1m03.0s), 002/360 VUs, 6529 complete and 0 interrupted iterations
+read    [  48% ] 000/240 VUs  1m02.7s/2m10s  160.00 iters/s
+write   [  48% ] 002/120 VUs  1m02.7s/2m10s  40.00 iters/s
+
+running (1m04.0s), 002/360 VUs, 6729 complete and 0 interrupted iterations
+read    [  49% ] 000/240 VUs  1m03.7s/2m10s  160.00 iters/s
+write   [  49% ] 002/120 VUs  1m03.7s/2m10s  40.00 iters/s
+
+running (1m05.0s), 003/360 VUs, 6929 complete and 0 interrupted iterations
+read    [  50% ] 001/240 VUs  1m04.7s/2m10s  160.00 iters/s
+write   [  50% ] 002/120 VUs  1m04.7s/2m10s  40.00 iters/s
+
+running (1m06.0s), 003/360 VUs, 7129 complete and 0 interrupted iterations
+read    [  51% ] 002/240 VUs  1m05.7s/2m10s  160.00 iters/s
+write   [  51% ] 001/120 VUs  1m05.7s/2m10s  40.00 iters/s
+
+running (1m07.0s), 002/360 VUs, 7329 complete and 0 interrupted iterations
+read    [  51% ] 000/240 VUs  1m06.7s/2m10s  160.00 iters/s
+write   [  51% ] 002/120 VUs  1m06.7s/2m10s  40.00 iters/s
+
+running (1m08.0s), 004/360 VUs, 7528 complete and 0 interrupted iterations
+read    [  52% ] 001/240 VUs  1m07.7s/2m10s  160.00 iters/s
+write   [  52% ] 003/120 VUs  1m07.7s/2m10s  40.00 iters/s
+
+running (1m09.0s), 004/360 VUs, 7728 complete and 0 interrupted iterations
+read    [  53% ] 001/240 VUs  1m08.7s/2m10s  160.00 iters/s
+write   [  53% ] 003/120 VUs  1m08.7s/2m10s  40.00 iters/s
+
+running (1m10.0s), 004/360 VUs, 7928 complete and 0 interrupted iterations
+read    [  54% ] 001/240 VUs  1m09.7s/2m10s  160.00 iters/s
+write   [  54% ] 003/120 VUs  1m09.7s/2m10s  40.00 iters/s
+
+running (1m11.0s), 003/360 VUs, 8129 complete and 0 interrupted iterations
+read    [  54% ] 001/240 VUs  1m10.7s/2m10s  160.00 iters/s
+write   [  54% ] 002/120 VUs  1m10.7s/2m10s  40.00 iters/s
+
+running (1m12.0s), 003/360 VUs, 8329 complete and 0 interrupted iterations
+read    [  55% ] 001/240 VUs  1m11.7s/2m10s  160.00 iters/s
+write   [  55% ] 002/120 VUs  1m11.7s/2m10s  40.00 iters/s
+
+running (1m13.0s), 004/360 VUs, 8528 complete and 0 interrupted iterations
+read    [  56% ] 001/240 VUs  1m12.7s/2m10s  160.00 iters/s
+write   [  56% ] 003/120 VUs  1m12.7s/2m10s  40.00 iters/s
+
+running (1m14.0s), 004/360 VUs, 8728 complete and 0 interrupted iterations
+read    [  57% ] 001/240 VUs  1m13.7s/2m10s  160.00 iters/s
+write   [  57% ] 003/120 VUs  1m13.7s/2m10s  40.00 iters/s
+
+running (1m15.0s), 004/360 VUs, 8928 complete and 0 interrupted iterations
+read    [  57% ] 001/240 VUs  1m14.7s/2m10s  160.00 iters/s
+write   [  57% ] 003/120 VUs  1m14.7s/2m10s  40.00 iters/s
+
+running (1m16.0s), 004/360 VUs, 9128 complete and 0 interrupted iterations
+read    [  58% ] 001/240 VUs  1m15.7s/2m10s  160.00 iters/s
+write   [  58% ] 003/120 VUs  1m15.7s/2m10s  40.00 iters/s
+
+running (1m17.0s), 004/360 VUs, 9328 complete and 0 interrupted iterations
+read    [  59% ] 001/240 VUs  1m16.7s/2m10s  160.00 iters/s
+write   [  59% ] 003/120 VUs  1m16.7s/2m10s  40.00 iters/s
+
+running (1m18.0s), 005/360 VUs, 9526 complete and 0 interrupted iterations
+read    [  60% ] 003/240 VUs  1m17.7s/2m10s  160.00 iters/s
+write   [  60% ] 002/120 VUs  1m17.7s/2m10s  40.00 iters/s
+
+running (1m19.0s), 004/360 VUs, 9736 complete and 0 interrupted iterations
+read    [  61% ] 000/240 VUs  1m18.7s/2m10s  179.86 iters/s
+write   [  61% ] 004/120 VUs  1m18.7s/2m10s  45.03 iters/s
+
+running (1m20.0s), 007/360 VUs, 9977 complete and 0 interrupted iterations
+read    [  61% ] 001/240 VUs  1m19.7s/2m10s  209.88 iters/s
+write   [  61% ] 006/120 VUs  1m19.7s/2m10s  52.56 iters/s
+
+running (1m21.0s), 052/360 VUs, 10204 complete and 0 interrupted iterations
+read    [  62% ] 026/240 VUs  1m20.7s/2m10s  220.00 iters/s
+write   [  62% ] 026/120 VUs  1m20.7s/2m10s  55.00 iters/s
+
+running (1m22.0s), 093/360 VUs, 10438 complete and 0 interrupted iterations
+read    [  63% ] 049/240 VUs  1m21.7s/2m10s  220.00 iters/s
+write   [  63% ] 044/120 VUs  1m21.7s/2m10s  55.00 iters/s
+
+running (1m23.0s), 125/360 VUs, 10681 complete and 0 interrupted iterations
+read    [  64% ] 063/240 VUs  1m22.7s/2m10s  220.00 iters/s
+write   [  64% ] 062/120 VUs  1m22.7s/2m10s  55.00 iters/s
+
+running (1m24.0s), 224/360 VUs, 10857 complete and 0 interrupted iterations
+read    [  64% ] 133/240 VUs  1m23.7s/2m10s  220.00 iters/s
+write   [  64% ] 091/120 VUs  1m23.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:18+03:00" level=warning msg="Insufficient VUs, reached 120 active VUs and cannot initialize more" executor=ramping-arrival-rate scenario=write
+time="2026-12-07T17:06:19+03:00" level=warning msg="Insufficient VUs, reached 240 active VUs and cannot initialize more" executor=ramping-arrival-rate scenario=read
+
+running (1m25.0s), 359/360 VUs, 10982 complete and 0 interrupted iterations
+read    [  65% ] 240/240 VUs  1m24.7s/2m10s  220.00 iters/s
+write   [  65% ] 117/120 VUs  1m24.7s/2m10s  55.00 iters/s
+
+running (1m26.0s), 347/360 VUs, 11219 complete and 0 interrupted iterations
+read    [  66% ] 227/240 VUs  1m25.7s/2m10s  220.00 iters/s
+write   [  66% ] 120/120 VUs  1m25.7s/2m10s  55.00 iters/s
+
+running (1m27.0s), 331/360 VUs, 11476 complete and 0 interrupted iterations
+read    [  67% ] 211/240 VUs  1m26.7s/2m10s  220.00 iters/s
+write   [  67% ] 120/120 VUs  1m26.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:21+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:21+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m28.0s), 308/360 VUs, 11740 complete and 0 interrupted iterations
+read    [  67% ] 188/240 VUs  1m27.7s/2m10s  220.00 iters/s
+write   [  67% ] 120/120 VUs  1m27.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:22+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m29.0s), 360/360 VUs, 11942 complete and 0 interrupted iterations
+read    [  68% ] 240/240 VUs  1m28.7s/2m10s  220.00 iters/s
+write   [  68% ] 120/120 VUs  1m28.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:23+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m30.0s), 294/360 VUs, 12245 complete and 0 interrupted iterations
+read    [  69% ] 176/240 VUs  1m29.7s/2m10s  220.00 iters/s
+write   [  69% ] 118/120 VUs  1m29.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:24+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:24+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:24+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:24+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:24+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m31.0s), 337/360 VUs, 12451 complete and 0 interrupted iterations
+read    [  70% ] 219/240 VUs  1m30.7s/2m10s  220.00 iters/s
+write   [  70% ] 118/120 VUs  1m30.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:25+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:25+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:25+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:25+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:25+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m32.0s), 357/360 VUs, 12681 complete and 0 interrupted iterations
+read    [  71% ] 239/240 VUs  1m31.7s/2m10s  220.00 iters/s
+write   [  71% ] 118/120 VUs  1m31.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:26+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m33.0s), 344/360 VUs, 12901 complete and 0 interrupted iterations
+read    [  71% ] 239/240 VUs  1m32.7s/2m10s  220.00 iters/s
+write   [  71% ] 105/120 VUs  1m32.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:27+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:27+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:27+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:27+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:27+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m34.0s), 354/360 VUs, 13059 complete and 0 interrupted iterations
+read    [  72% ] 240/240 VUs  1m33.7s/2m10s  220.00 iters/s
+write   [  72% ] 114/120 VUs  1m33.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:28+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m35.0s), 336/360 VUs, 13318 complete and 0 interrupted iterations
+read    [  73% ] 216/240 VUs  1m34.7s/2m10s  220.00 iters/s
+write   [  73% ] 120/120 VUs  1m34.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:29+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m36.0s), 359/360 VUs, 13524 complete and 0 interrupted iterations
+read    [  74% ] 239/240 VUs  1m35.7s/2m10s  220.00 iters/s
+write   [  74% ] 120/120 VUs  1m35.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:30+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:30+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:30+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:30+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:30+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m37.0s), 280/360 VUs, 13852 complete and 0 interrupted iterations
+read    [  74% ] 162/240 VUs  1m36.7s/2m10s  220.00 iters/s
+write   [  74% ] 118/120 VUs  1m36.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:31+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m38.0s), 336/360 VUs, 14059 complete and 0 interrupted iterations
+read    [  75% ] 220/240 VUs  1m37.7s/2m10s  220.00 iters/s
+write   [  75% ] 116/120 VUs  1m37.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:32+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:32+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m39.0s), 360/360 VUs, 14294 complete and 0 interrupted iterations
+read    [  76% ] 240/240 VUs  1m38.7s/2m10s  220.00 iters/s
+write   [  76% ] 120/120 VUs  1m38.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:33+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:33+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:33+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:33+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:33+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:33+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m40.0s), 314/360 VUs, 14544 complete and 0 interrupted iterations
+read    [  77% ] 194/240 VUs  1m39.7s/2m10s  220.00 iters/s
+write   [  77% ] 120/120 VUs  1m39.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:34+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m41.0s), 360/360 VUs, 14710 complete and 0 interrupted iterations
+read    [  77% ] 240/240 VUs  1m40.7s/2m10s  220.00 iters/s
+write   [  77% ] 120/120 VUs  1m40.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:35+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:35+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:35+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:35+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m42.0s), 360/360 VUs, 14893 complete and 0 interrupted iterations
+read    [  78% ] 240/240 VUs  1m41.7s/2m10s  220.00 iters/s
+write   [  78% ] 120/120 VUs  1m41.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:36+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m43.0s), 351/360 VUs, 15114 complete and 0 interrupted iterations
+read    [  79% ] 232/240 VUs  1m42.7s/2m10s  220.00 iters/s
+write   [  79% ] 119/120 VUs  1m42.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:37+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m44.0s), 290/360 VUs, 15358 complete and 0 interrupted iterations
+read    [  80% ] 187/240 VUs  1m43.7s/2m10s  220.00 iters/s
+write   [  80% ] 103/120 VUs  1m43.7s/2m10s  55.00 iters/s
+time="2026-12-07T17:06:38+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:38+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:38+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m45.0s), 352/360 VUs, 15522 complete and 0 interrupted iterations
+read    [  81% ] 232/240 VUs  1m44.7s/2m10s  239.90 iters/s
+write   [  81% ] 120/120 VUs  1m44.7s/2m10s  60.02 iters/s
+time="2026-12-07T17:06:39+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:39+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m46.0s), 360/360 VUs, 15791 complete and 0 interrupted iterations
+read    [  81% ] 240/240 VUs  1m45.7s/2m10s  269.91 iters/s
+write   [  81% ] 120/120 VUs  1m45.7s/2m10s  67.55 iters/s
+time="2026-12-07T17:06:40+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:40+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:40+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m47.0s), 360/360 VUs, 16030 complete and 0 interrupted iterations
+read    [  82% ] 240/240 VUs  1m46.7s/2m10s  280.00 iters/s
+write   [  82% ] 120/120 VUs  1m46.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:41+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m48.0s), 346/360 VUs, 16278 complete and 0 interrupted iterations
+read    [  83% ] 226/240 VUs  1m47.7s/2m10s  280.00 iters/s
+write   [  83% ] 120/120 VUs  1m47.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:42+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m49.0s), 360/360 VUs, 16361 complete and 0 interrupted iterations
+read    [  84% ] 240/240 VUs  1m48.7s/2m10s  280.00 iters/s
+write   [  84% ] 120/120 VUs  1m48.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:43+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m50.0s), 331/360 VUs, 16424 complete and 0 interrupted iterations
+read    [  84% ] 240/240 VUs  1m49.7s/2m10s  280.00 iters/s
+write   [  84% ] 091/120 VUs  1m49.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:44+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m51.0s), 356/360 VUs, 16533 complete and 0 interrupted iterations
+read    [  85% ] 240/240 VUs  1m50.7s/2m10s  280.00 iters/s
+write   [  85% ] 116/120 VUs  1m50.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:45+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+
+running (1m51.9s), 331/360 VUs, 16686 complete and 0 interrupted iterations
+read    [  86% ] 240/240 VUs  1m51.7s/2m10s  280.00 iters/s
+write   [  86% ] 091/120 VUs  1m51.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:46+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m52.9s), 333/360 VUs, 16769 complete and 0 interrupted iterations
+read    [  87% ] 240/240 VUs  1m52.7s/2m10s  280.00 iters/s
+write   [  87% ] 093/120 VUs  1m52.7s/2m10s  70.00 iters/s
+
+running (1m54.0s), 329/360 VUs, 16929 complete and 0 interrupted iterations
+read    [  87% ] 236/240 VUs  1m53.7s/2m10s  280.00 iters/s
+write   [  87% ] 093/120 VUs  1m53.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/quotes\": request timeout"
+time="2026-12-07T17:06:48+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m55.0s), 323/360 VUs, 17055 complete and 0 interrupted iterations
+read    [  88% ] 239/240 VUs  1m54.7s/2m10s  280.00 iters/s
+write   [  88% ] 084/120 VUs  1m54.7s/2m10s  70.00 iters/s
+
+running (1m56.0s), 345/360 VUs, 17240 complete and 0 interrupted iterations
+read    [  89% ] 226/240 VUs  1m55.7s/2m10s  280.00 iters/s
+write   [  89% ] 119/120 VUs  1m55.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:50+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m56.9s), 358/360 VUs, 17445 complete and 0 interrupted iterations
+read    [  90% ] 240/240 VUs  1m56.7s/2m10s  280.00 iters/s
+write   [  90% ] 118/120 VUs  1m56.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:51+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (1m57.9s), 350/360 VUs, 17710 complete and 0 interrupted iterations
+read    [  91% ] 230/240 VUs  1m57.7s/2m10s  280.00 iters/s
+write   [  91% ] 120/120 VUs  1m57.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:52+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m59.0s), 360/360 VUs, 17936 complete and 0 interrupted iterations
+read    [  91% ] 240/240 VUs  1m58.7s/2m10s  280.00 iters/s
+write   [  91% ] 120/120 VUs  1m58.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:53+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:53+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:53+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:53+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:53+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (1m59.9s), 337/360 VUs, 18077 complete and 0 interrupted iterations
+read    [  92% ] 240/240 VUs  1m59.7s/2m10s  280.00 iters/s
+write   [  92% ] 097/120 VUs  1m59.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:54+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (2m00.9s), 352/360 VUs, 18267 complete and 0 interrupted iterations
+read    [  93% ] 240/240 VUs  2m00.7s/2m10s  280.00 iters/s
+write   [  93% ] 112/120 VUs  2m00.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:55+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (2m02.0s), 359/360 VUs, 18492 complete and 0 interrupted iterations
+read    [  94% ] 239/240 VUs  2m01.7s/2m10s  280.00 iters/s
+write   [  94% ] 120/120 VUs  2m01.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:56+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (2m02.9s), 328/360 VUs, 18700 complete and 0 interrupted iterations
+read    [  94% ] 240/240 VUs  2m02.7s/2m10s  280.00 iters/s
+write   [  94% ] 088/120 VUs  2m02.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:57+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:57+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:57+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:57+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:57+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (2m03.9s), 350/360 VUs, 18989 complete and 0 interrupted iterations
+read    [  95% ] 230/240 VUs  2m03.7s/2m10s  280.00 iters/s
+write   [  95% ] 120/120 VUs  2m03.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:58+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (2m05.0s), 330/360 VUs, 19284 complete and 0 interrupted iterations
+read    [  96% ] 210/240 VUs  2m04.7s/2m10s  280.00 iters/s
+write   [  96% ] 120/120 VUs  2m04.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:06:59+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:06:59+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:59+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:59+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:06:59+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (2m05.9s), 355/360 VUs, 19552 complete and 0 interrupted iterations
+read    [  97% ] 237/240 VUs  2m05.7s/2m10s  280.00 iters/s
+write   [  97% ] 118/120 VUs  2m05.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:07:00+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:00+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:00+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (2m06.9s), 360/360 VUs, 19732 complete and 0 interrupted iterations
+read    [  97% ] 240/240 VUs  2m06.7s/2m10s  280.00 iters/s
+write   [  97% ] 120/120 VUs  2m06.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:01+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+running (2m07.9s), 360/360 VUs, 19825 complete and 0 interrupted iterations
+read    [  98% ] 240/240 VUs  2m07.7s/2m10s  280.00 iters/s
+write   [  98% ] 120/120 VUs  2m07.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:02+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (2m08.9s), 358/360 VUs, 19942 complete and 0 interrupted iterations
+read    [  99% ] 240/240 VUs  2m08.7s/2m10s  280.00 iters/s
+write   [  99% ] 118/120 VUs  2m08.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:03+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (2m09.9s), 357/360 VUs, 20139 complete and 0 interrupted iterations
+read    [ 100% ] 237/240 VUs  2m09.7s/2m10s  280.00 iters/s
+write   [ 100% ] 120/120 VUs  2m09.7s/2m10s  70.00 iters/s
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+time="2026-12-07T17:07:04+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (2m10.9s), 183/360 VUs, 20372 complete and 0 interrupted iterations
+read  ↓ [ 100% ] 226/240 VUs  2m10s  280.00 iters/s
+write ↓ [ 100% ] 120/120 VUs  2m10s  70.00 iters/s
+time="2026-12-07T17:07:05+03:00" level=warning msg="Request Failed" error="Get \"http://localhost:3333/api/ratings\": request timeout"
+
+running (2m11.9s), 052/360 VUs, 20503 complete and 0 interrupted iterations
+read  ↓ [ 100% ] 226/240 VUs  2m10s  280.00 iters/s
+write ↓ [ 100% ] 120/120 VUs  2m10s  70.00 iters/s
+time="2026-12-07T17:07:06+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+time="2026-12-07T17:07:06+03:00" level=warning msg="Request Failed" error="Post \"http://localhost:3333/api/pizza\": request timeout"
+
+
+  █ THRESHOLDS 
+
+    checks
+    ✗ 'rate>0.99' rate=95.14%
+
+    http_req_duration
+    ✗ 'p(95)<150' p(95)=2.39s
+    ✗ 'p(99)<300' p(99)=3.99s
+
+    http_req_failed
+    ✗ 'rate<0.01' rate=4.85%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 79076  595.94545/s
+    checks_succeeded...: 95.14% 75236 out of 79076
+    checks_failed......: 4.85%  3840 out of 79076
+
+    ✓ register: HTTP 201
+    ✓ register: response contract
+    ✓ login: HTTP 200
+    ✓ login: response contract
+    ✗ quotes: HTTP 200
+      ↳  99% — ✓ 16402 / ✗ 54
+    ✗ quotes: response contract
+      ↳  99% — ✓ 16402 / ✗ 54
+    ✗ read_ratings: HTTP 200
+      ↳  98% — ✓ 16212 / ✗ 244
+    ✗ read_ratings: response contract
+      ↳  98% — ✓ 16212 / ✗ 244
+    ✗ pizza: HTTP 200
+      ↳  61% — ✓ 2525 / ✗ 1574
+    ✗ pizza: response contract
+      ↳  61% — ✓ 2525 / ✗ 1574
+    ✗ write_rating: HTTP 201
+      ↳  98% — ✓ 2477 / ✗ 48
+    ✗ write_rating: response contract
+      ↳  98% — ✓ 2477 / ✗ 48
+
+    CUSTOM
+    scenario_start_ms..............: 1796652294348 min=1796652294348 max=1796652294348
+
+    HTTP
+    http_req_duration..............: avg=434.18ms min=324µs  med=42.57ms  max=4.05s p(90)=1.39s    p(95)=2.39s
+      { expected_response:true }...: avg=319.8ms  min=324µs  med=19.32ms  max=3.99s p(90)=993.03ms p(95)=1.61s
+    http_req_failed................: 4.85%         1920 out of 39538
+    http_reqs......................: 39538         297.972725/s
+
+    EXECUTION
+    dropped_iterations.............: 5141          38.744443/s
+    iteration_duration.............: avg=836.01ms min=1.06ms med=193.45ms max=8.01s p(90)=2.56s    p(95)=3.6s 
+    iterations.....................: 20555         154.909944/s
+    vus............................: 52            min=0             max=360          
+    vus_max........................: 360           min=360           max=360          
+
+    NETWORK
+    data_received..................: 42 MB         316 kB/s
+    data_sent......................: 4.9 MB        37 kB/s
+
+
+
+
+running (2m12.7s), 000/360 VUs, 20555 complete and 0 interrupted iterations
+read  ✓ [ 100% ] 000/240 VUs  2m10s  280.00 iters/s
+write ✓ [ 100% ] 000/120 VUs  2m10s  70.00 iters/s
+time="2026-12-07T17:07:07+03:00" level=error msg="thresholds on metrics 'checks, http_req_duration, http_req_failed' have been crossed"

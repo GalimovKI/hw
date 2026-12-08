@@ -1,0 +1,182 @@
+1796652384174202000
+50000 100000
+usage_usec 32923839
+user_usec 30000787
+system_usec 2923052
+nice_usec 0
+nr_periods 914
+nr_throttled 239
+throttled_usec 27084571
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 33.1 164272
+1796652387477961000
+50000 100000
+usage_usec 34551855
+user_usec 31452206
+system_usec 3099649
+nice_usec 0
+nr_periods 947
+nr_throttled 272
+throttled_usec 32248065
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 18.0 166080
+1796652390693678000
+50000 100000
+usage_usec 36162370
+user_usec 32913297
+system_usec 3249072
+nice_usec 0
+nr_periods 979
+nr_throttled 304
+throttled_usec 37019281
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 26.8 170256
+1796652393904279000
+50000 100000
+usage_usec 37786777
+user_usec 34371543
+system_usec 3415234
+nice_usec 0
+nr_periods 1012
+nr_throttled 337
+throttled_usec 42758280
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 22.7 164768
+1796652397194089000
+50000 100000
+usage_usec 39427371
+user_usec 35878835
+system_usec 3548535
+nice_usec 0
+nr_periods 1044
+nr_throttled 369
+throttled_usec 47122329
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 18.6 126800
+1796652400518025000
+50000 100000
+usage_usec 41056857
+user_usec 37364719
+system_usec 3692137
+nice_usec 0
+nr_periods 1077
+nr_throttled 402
+throttled_usec 52013547
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 16.0 160528
+1796652403747301000
+50000 100000
+usage_usec 42631372
+user_usec 38765683
+system_usec 3865689
+nice_usec 0
+nr_periods 1110
+nr_throttled 435
+throttled_usec 58371658
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 6.8 74528
+1796652407075155000
+50000 100000
+usage_usec 44498817
+user_usec 40254276
+system_usec 4244541
+nice_usec 0
+nr_periods 1147
+nr_throttled 471
+throttled_usec 64379153
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 17.2 137520
+1796652410714141000
+50000 100000
+usage_usec 46131705
+user_usec 41666471
+system_usec 4465233
+nice_usec 0
+nr_periods 1180
+nr_throttled 504
+throttled_usec 70151414
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 19.5 135904
+1796652414015752000
+50000 100000
+usage_usec 47762545
+user_usec 43097827
+system_usec 4664718
+nice_usec 0
+nr_periods 1212
+nr_throttled 536
+throttled_usec 75435525
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 62.1 171632
+1796652417224292000
+50000 100000
+usage_usec 49379289
+user_usec 44532882
+system_usec 4846406
+nice_usec 0
+nr_periods 1245
+nr_throttled 569
+throttled_usec 80694721
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 20.0 154640
+1796652420514718000
+50000 100000
+usage_usec 50993370
+user_usec 46020948
+system_usec 4972421
+nice_usec 0
+nr_periods 1277
+nr_throttled 601
+throttled_usec 85525858
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 20.5 172480
+1796652423691964000
+50000 100000
+usage_usec 52632979
+user_usec 47457110
+system_usec 5175868
+nice_usec 0
+nr_periods 1310
+nr_throttled 634
+throttled_usec 91115955
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 16.9 138544
+1796652427012274000
+50000 100000
+usage_usec 54086949
+user_usec 48750101
+system_usec 5336848
+nice_usec 0
+nr_periods 1340
+nr_throttled 662
+throttled_usec 94985829
+nr_bursts 0
+burst_usec 0
+536870912
+k6 ps: 11.3 109472

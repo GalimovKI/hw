@@ -1,0 +1,307 @@
+{
+  "scenario_starts_unix_ms": {
+    "read": 1796652294348,
+    "write": 1796652294348
+  },
+  "overall": {
+    "http_reqs.register": 1,
+    "http_reqs.login": 1,
+    "http_reqs.quotes": 16456,
+    "http_reqs.read_ratings": 16456,
+    "http_reqs.pizza": 4099,
+    "http_reqs.write_rating": 2525,
+    "dropped_iterations.write": 1040,
+    "dropped_iterations.read": 4101
+  },
+  "steps": [
+    {
+      "step": 1,
+      "target_iters_per_second": 50,
+      "window_unix_ns": [
+        1796652298348000000,
+        1796652320348000000
+      ],
+      "duration": 22.0,
+      "requests": 2200,
+      "rps": 100.0,
+      "med": 2.0555,
+      "p95": 94.26905000000001,
+      "p99": 562.0460100000001,
+      "error_pct": 0.0,
+      "checks_pct": 100.0,
+      "cpu_avg_pct": 30.403636363636362,
+      "cpu_max_pct": 65.29,
+      "ram_max_mib": 25.74,
+      "docker_samples": 44,
+      "slo": false,
+      "operations": {
+        "quotes": {
+          "count": 880,
+          "p95": 55.26409999999997,
+          "status": {
+            "200": 880
+          }
+        },
+        "read_ratings": {
+          "count": 880,
+          "p95": 9.770299999999999,
+          "status": {
+            "200": 880
+          }
+        },
+        "pizza": {
+          "count": 220,
+          "p95": 446.3307,
+          "status": {
+            "200": 220
+          }
+        },
+        "write_rating": {
+          "count": 220,
+          "p95": 6.940200000000022,
+          "status": {
+            "201": 220
+          }
+        }
+      },
+      "dropped": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    {
+      "step": 2,
+      "target_iters_per_second": 125,
+      "window_unix_ns": [
+        1796652324348000000,
+        1796652346348000000
+      ],
+      "duration": 22.0,
+      "requests": 5456,
+      "rps": 248.0,
+      "med": 1.7825,
+      "p95": 1029.0855000000001,
+      "p99": 1821.7716499999979,
+      "error_pct": 0.7697947214076246,
+      "checks_pct": 99.23020527859238,
+      "cpu_avg_pct": 52.98840909090909,
+      "cpu_max_pct": 83.32,
+      "ram_max_mib": 63.29,
+      "docker_samples": 44,
+      "slo": false,
+      "operations": {
+        "quotes": {
+          "count": 2200,
+          "p95": 850.8289000000013,
+          "status": {
+            "200": 2200
+          }
+        },
+        "read_ratings": {
+          "count": 2200,
+          "p95": 905.9395500000013,
+          "status": {
+            "200": 2200
+          }
+        },
+        "pizza": {
+          "count": 549,
+          "p95": 2161.9684,
+          "status": {
+            "200": 507,
+            "401": 24,
+            "500": 17,
+            "0": 1
+          }
+        },
+        "write_rating": {
+          "count": 507,
+          "p95": 112.52959999999999,
+          "status": {
+            "201": 507
+          }
+        }
+      },
+      "dropped": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    {
+      "step": 3,
+      "target_iters_per_second": 200,
+      "window_unix_ns": [
+        1796652350348000000,
+        1796652372348000000
+      ],
+      "duration": 22.0,
+      "requests": 8796,
+      "rps": 399.8181818181818,
+      "med": 0.886,
+      "p95": 66.038,
+      "p99": 104.78244999999998,
+      "error_pct": 0.0,
+      "checks_pct": 100.0,
+      "cpu_avg_pct": 59.46545454545455,
+      "cpu_max_pct": 63.89,
+      "ram_max_mib": 40.88,
+      "docker_samples": 44,
+      "slo": true,
+      "operations": {
+        "quotes": {
+          "count": 3520,
+          "p95": 2.9444500000000016,
+          "status": {
+            "200": 3520
+          }
+        },
+        "read_ratings": {
+          "count": 3520,
+          "p95": 4.253550000000002,
+          "status": {
+            "200": 3520
+          }
+        },
+        "pizza": {
+          "count": 878,
+          "p95": 138.17915,
+          "status": {
+            "200": 878
+          }
+        },
+        "write_rating": {
+          "count": 878,
+          "p95": 5.7495,
+          "status": {
+            "201": 878
+          }
+        }
+      },
+      "dropped": {
+        "read": 0,
+        "write": 0
+      }
+    },
+    {
+      "step": 4,
+      "target_iters_per_second": 275,
+      "window_unix_ns": [
+        1796652376348000000,
+        1796652398348000000
+      ],
+      "duration": 22.0,
+      "requests": 9449,
+      "rps": 429.5,
+      "med": 382.611,
+      "p95": 2835.668600000004,
+      "p99": 3999.8738399999997,
+      "error_pct": 5.39739654989946,
+      "checks_pct": 94.60260345010055,
+      "cpu_avg_pct": 63.56454545454545,
+      "cpu_max_pct": 66.83,
+      "ram_max_mib": 112.3,
+      "docker_samples": 44,
+      "slo": false,
+      "operations": {
+        "quotes": {
+          "count": 4244,
+          "p95": 725.5638,
+          "status": {
+            "200": 4244
+          }
+        },
+        "read_ratings": {
+          "count": 4145,
+          "p95": 2220.565200000001,
+          "status": {
+            "200": 4124,
+            "0": 21
+          }
+        },
+        "pizza": {
+          "count": 769,
+          "p95": 3999.9276,
+          "status": {
+            "200": 300,
+            "500": 387,
+            "401": 6,
+            "0": 76
+          }
+        },
+        "write_rating": {
+          "count": 291,
+          "p95": 3999.947,
+          "status": {
+            "201": 271,
+            "0": 20
+          }
+        }
+      },
+      "dropped": {
+        "read": 534,
+        "write": 399
+      }
+    },
+    {
+      "step": 5,
+      "target_iters_per_second": 350,
+      "window_unix_ns": [
+        1796652402348000000,
+        1796652424348000000
+      ],
+      "duration": 22.0,
+      "requests": 6765,
+      "rps": 307.5,
+      "med": 666.118,
+      "p95": 3999.9078,
+      "p99": 4000.68724,
+      "error_pct": 18.240946045824096,
+      "checks_pct": 81.75905395417591,
+      "cpu_avg_pct": 66.24,
+      "cpu_max_pct": 78.64,
+      "ram_max_mib": 134.3,
+      "docker_samples": 44,
+      "slo": false,
+      "operations": {
+        "quotes": {
+          "count": 2811,
+          "p95": 2198.841,
+          "status": {
+            "200": 2757,
+            "0": 54
+          }
+        },
+        "read_ratings": {
+          "count": 2845,
+          "p95": 4000.006,
+          "status": {
+            "0": 206,
+            "200": 2639
+          }
+        },
+        "pizza": {
+          "count": 1024,
+          "p95": 4000.1211,
+          "status": {
+            "0": 105,
+            "500": 600,
+            "200": 75,
+            "401": 244
+          }
+        },
+        "write_rating": {
+          "count": 85,
+          "p95": 4000.8312,
+          "status": {
+            "0": 25,
+            "201": 60
+          }
+        }
+      },
+      "dropped": {
+        "read": 3328,
+        "write": 506
+      }
+    }
+  ]
+}
